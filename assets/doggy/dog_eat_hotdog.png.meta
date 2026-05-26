@@ -1,0 +1,134 @@
+{
+  "ver": "1.0.27",
+  "importer": "image",
+  "imported": true,
+  "uuid": "ea35feef-9030-4c6d-b434-335ceda68373",
+  "files": [
+    ".json",
+    ".png"
+  ],
+  "subMetas": {
+    "6c48a": {
+      "importer": "texture",
+      "uuid": "ea35feef-9030-4c6d-b434-335ceda68373@6c48a",
+      "displayName": "dog_eat_hotdog",
+      "id": "6c48a",
+      "name": "texture",
+      "userData": {
+        "wrapModeS": "clamp-to-edge",
+        "wrapModeT": "clamp-to-edge",
+        "imageUuidOrDatabaseUri": "ea35feef-9030-4c6d-b434-335ceda68373",
+        "isUuid": true,
+        "visible": false,
+        "minfilter": "linear",
+        "magfilter": "linear",
+        "mipfilter": "none",
+        "anisotropy": 0
+      },
+      "ver": "1.0.22",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "f9941": {
+      "importer": "sprite-frame",
+      "uuid": "ea35feef-9030-4c6d-b434-335ceda68373@f9941",
+      "displayName": "dog_eat_hotdog",
+      "id": "f9941",
+      "name": "spriteFrame",
+      "userData": {
+        "trimThreshold": 1,
+        "rotated": false,
+        "offsetX": -28.5,
+        "offsetY": -24.5,
+        "trimX": 607,
+        "trimY": 277,
+        "width": 1257,
+        "height": 1179,
+        "rawWidth": 2528,
+        "rawHeight": 1684,
+        "borderTop": 0,
+        "borderBottom": 0,
+        "borderLeft": 0,
+        "borderRight": 0,
+        "packable": true,
+        "pixelsToUnit": 100,
+        "pivotX": 0.5,
+        "pivotY": 0.5,
+        "meshType": 0,
+        "vertices": {
+          "rawPosition": [
+            -628.5,
+            -589.5,
+            0,
+            628.5,
+            -589.5,
+            0,
+            -628.5,
+            589.5,
+            0,
+            628.5,
+            589.5,
+            0
+          ],
+          "indexes": [
+            0,
+            1,
+            2,
+            2,
+            1,
+            3
+          ],
+          "uv": [
+            607,
+            1407,
+            1864,
+            1407,
+            607,
+            228,
+            1864,
+            228
+          ],
+          "nuv": [
+            0.2401107594936709,
+            0.13539192399049882,
+            0.7373417721518988,
+            0.13539192399049882,
+            0.2401107594936709,
+            0.8355106888361045,
+            0.7373417721518988,
+            0.8355106888361045
+          ],
+          "minPos": [
+            -628.5,
+            -589.5,
+            0
+          ],
+          "maxPos": [
+            628.5,
+            589.5,
+            0
+          ]
+        },
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "ea35feef-9030-4c6d-b434-335ceda68373@6c48a",
+        "atlasUuid": "",
+        "trimType": "auto"
+      },
+      "ver": "1.0.12",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "type": "sprite-frame",
+    "fixAlphaTransparencyArtifacts": false,
+    "hasAlpha": true,
+    "redirect": "ea35feef-9030-4c6d-b434-335ceda68373@6c48a"
+  }
+}
